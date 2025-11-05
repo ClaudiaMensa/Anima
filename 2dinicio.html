@@ -1,1 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula Interativa: Roteiro de Emoções</title>
+    <!-- Carrega o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Carrega a fonte Inter para um visual mais limpo -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos personalizados -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Classes personalizadas para formatar o roteiro */
+        .screenplay {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f8f9fa; /* Um fundo levemente acinzentado */
+            border: 1px solid #dee2e6;
+            padding: 24px; /* Mais preenchimento */
+            margin: 20px 0;
+            border-radius: 8px;
+            color: #212529;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .screenplay .scene-heading {
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+        .screenplay .action {
+            margin-top: 10px;
+            margin-bottom: 10px;
+            max-width: 100%; /* Garante que não transborde */
+        }
+        .screenplay .character {
+            text-transform: uppercase;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 5px;
+            /* Remove margens de diálogo para centralizar corretamente */
+            margin-left: 0; 
+            margin-right: 0;
+        }
+        .screenplay .dialogue {
+            text-align: left;
+            /* Indentação padrão de diálogo */
+            margin-left: 20%; 
+            margin-right: 20%;
+            margin-bottom: 10px;
+        }
+        .screenplay .parenthetical {
+            text-align: center;
+            /* Indentação padrão de parênteses */
+            margin-left: 25%; 
+            margin-right: 25%;
+            margin-bottom: 5px;
+            font-style: italic;
+        }
+        .screenplay .sfx {
+            font-weight: bold;
+            text-transform: uppercase;
+        }
 
+        /* Ajustes para telas menores */
+        @media (max-width: 640px) {
+            .screenplay .dialogue,
+            .screenplay .parenthetical {
+                margin-left: 10%;
+                margin-right: 10%;
+            }
+            .screenplay .character {
+                margin-left: 10%;
+                margin-right: 10%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 leading-relaxed">
+
+    <!-- Container Principal -->
+    <div class="container mx-auto max-w-4xl p-6 sm:p-10">
+
+        <!-- Cabeçalho -->
+        <header class="mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-indigo-700 mb-4">Aula Interativa: Como Criar um Roteiro de Animação sobre Inteligência Emocional</h1>
+            <p class="text-xl text-gray-600 mb-3"><strong>Objetivo:</strong> Adaptar as regras de um roteiro 2D para criar uma história educativa e divertida para crianças, protagonizada por 6 Emoções.</p>
+            <p class="text-lg text-gray-600 mb-3"><strong>Ferramentas:</strong> Os conceitos do "Guia: Roteiro de Animação 2D".</p>
+            <p class="text-xl text-red-600 font-semibold mb-6"><strong>O Desafio:</strong> Ensinar inteligência emocional.</p>
+            <hr class="border-t-2 border-gray-200">
+        </header>
+
+        <!-- Passo 1: O Conceito -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 hover:shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-5">Passo 1: O Conceito (O Coração da História)</h2>
+            <p class="mb-4 text-lg">Usando a "Seção 1" do nosso guia, vamos definir o *nosso* projeto.</p>
+            <ul class="list-none space-y-5">
+                <li>
+                    <strong class="text-lg block">Público-alvo:</strong> Crianças (ex: 5-8 anos).
+                    <p class="text-md text-gray-700 italic ml-4 mt-1">*Implicação:* A linguagem deve ser simples, as ações muito claras e o humor visual (pastelão, sons engraçados).</p>
+                </li>
+                <li>
+                    <strong class="text-lg block">Tema:</strong> Inteligência Emocional.
+                    <p class="text-md text-gray-700 italic ml-4 mt-1">*Implicação:* A história *tem* de ter uma lição. Ex: "Todas as emoções são válidas" ou "O que fazer quando se sente Raiva".</p>
+                </li>
+                <li>
+                    <strong class="text-lg block">Personagens Principais (O Seu Elenco):</strong> As 6 Emoções.
+                    <ol class="list-decimal pl-10 mt-2 space-y-2">
+                        <li><strong>Alegria</strong> (Saltitante, brilhante)</li>
+                        <li><strong>Tristeza</strong> (Lenta, azulada)</li>
+                        <li><strong>Raiva</strong> (Vermelho, explosivo, cabeça quente)</li>
+                        <li><strong>Medo</strong> (Roxo, trémulo, olhos grandes)</li>
+                        <li><strong>Orgulho</strong> (Peito estufado, queixo para cima)</li>
+                        <li><strong>Curiosidade</strong> (Olhos atentos, a inclinar-se para a frente)</li>
+                    </ol>
+                </li>
+                <li>
+                    <strong class="text-lg block">Logline (A Nossa Missão):</strong>
+                    <p class="text-md text-gray-700 italic ml-4 mt-1">*Exemplo de Logline:* "Dentro da mente de uma criança, seis emoções (Alegria, Raiva, etc.) têm de aprender a trabalhar juntas para a ajudar a lidar com o seu primeiro dia de escola."</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Passo 2: Exercício Interativo -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 hover:shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-5">Passo 2: Exercício Interativo - Descrevendo Emoções</h2>
+            <p class="mb-4 text-lg">Na animação, "mostrar" é tudo. Como roteirista, *tem* de descrever como uma emoção se parece e age.</p>
+            <p class="font-semibold text-xl mb-6">Complete estas ideias (pense visualmente!):</p>
+            
+            <div class="space-y-8">
+                <!-- Raiva -->
+                <div>
+                    <h3 class="font-bold text-2xl mb-3 text-red-600">Quando a RAIVA aparece, como é que ela se mexe?</h3>
+                    <div class="space-y-3 pl-4">
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Pés a bater no chão (<code class="text-sm bg-gray-200 p-1 rounded">SFX: STOMP! STOMP!</code>)</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Fumo a sair das orelhas (<code class="text-sm bg-gray-200 p-1 rounded">SFX: ASSOBIO DE CHALEIRA</code>)</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Fica todo vermelho e incha como um balão.</span></div>
+                    </div>
+                </div>
+                <!-- Tristeza -->
+                <div>
+                    <h3 class="font-bold text-2xl mb-3 text-blue-600">Como é que a TRISTEZA afeta o ambiente?</h3>
+                    <div class="space-y-3 pl-4">
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>As cores à sua volta ficam menos saturadas.</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Ela deixa um rasto de pingos de água.</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>A música de fundo fica lenta (violino triste).</span></div>
+                    </div>
+                </div>
+                <!-- Alegria -->
+                <div>
+                    <h3 class="font-bold text-2xl mb-3 text-yellow-500">Como é que a ALEGRIA entra numa cena?</h3>
+                    <div class="space-y-3 pl-4">
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Ela entra a dançar, deixando um rasto de brilho.</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Ela dá um salto mortal (<code class="text-sm bg-gray-200 p-1 rounded">SFX: BOING!</code>).</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Ela não anda, ela flutua.</span></div>
+                    </div>
+                </div>
+                <!-- Orgulho -->
+                <div>
+                    <h3 class="font-bold text-2xl mb-3 text-purple-600">Como é que o ORGULHO se mostra?</h3>
+                    <div class="space-y-3 pl-4">
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Estufa o peito e põe o queixo para cima.</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Um brilho dourado aparece à sua volta. (<code class="text-sm bg-gray-200 p-1 rounded">SFX: BRILHO SUAVE</code>)</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Mostra uma medalha (imaginária ou real).</span></div>
+                    </div>
+                </div>
+                <!-- Curiosidade -->
+                <div>
+                    <h3 class="font-bold text-2xl mb-3 text-cyan-600">Como é que a CURIOSIDADE age?</h3>
+                    <div class="space-y-3 pl-4">
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Inclina-se para a frente, olhos arregalados como lupas.</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Anda na ponta dos pés. (<code class="text-sm bg-gray-200 p-1 rounded">SFX: PASSOS LEVES</code>)</span></div>
+                        <div class="flex items-center text-lg"><div class="flex-shrink-0 w-6 h-6 border-2 border-gray-400 rounded-full mr-4"></div><span>Tira um ponto de interrogação (?) da cabeça.</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="mt-8 font-semibold italic text-lg">*Faça isto para as 6 emoções!* Esta é a sua "bíblia" de animação.</p>
+        </section>
+
+        <!-- Passo 3: A Estrutura -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 hover:shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-5">Passo 3: A Estrutura (A Jornada Emocional)</h2>
+            <p class="mb-6 text-lg">Vamos usar a "Estrutura de Três Atos" para a nossa lição.</p>
+            <div class="space-y-6">
+                <div class="border-l-4 border-indigo-200 pl-4">
+                    <h3 class="text-2xl font-bold">Ato I: A Apresentação (O Sentimento Normal)</h3>
+                    <ul class="list-disc pl-8 mt-3 space-y-2 text-md">
+                        <li>Apresentamos a criança (ex: LÉO, 7 anos) e as suas Emoções num dia normal. A Alegria está no comando.</li>
+                        <li><strong>O Problema (Incidente):</strong> O Léo vai fazer algo que o desafia. (Ex: A mãe diz que ele tem de partilhar o seu brinquedo favorito com o primo).</li>
+                    </ul>
+                </div>
+                <div class="border-l-4 border-indigo-200 pl-4">
+                    <h3 class="text-2xl font-bold">Ato II: O Conflito (A Desordem Emocional)</h3>
+                    <ul class="list-disc pl-8 mt-3 space-y-2 text-md">
+                        <li>As Emoções reagem!</li>
+                        <li>A RAIVA assume o controlo. "É MEU!" (O Léo faz uma birra).</li>
+                        <li>O MEDO aparece. "E se o primo o parte?"</li>
+                        <li>A ALEGRIA tenta lutar. "Mas partilhar é divertido!"</li>
+                        <li class="italic">*Esta é a parte principal:* As emoções lutam, tropeçam, causam confusão. O Léo está assoberbado, chorando e gritando.</li>
+                    </ul>
+                </div>
+                <div class="border-l-4 border-indigo-200 pl-4">
+                    <h3 class="text-2xl font-bold">Ato III: A Resolução (A Lição Aprendida)</h3>
+                    <ul class="list-disc pl-8 mt-3 space-y-2 text-md">
+                        <li><strong>O Clímax:</strong> As emoções param. A Tristeza aproxima-se. "Sentimo-nos mal porque gostamos do brinquedo e temos medo de o perder."</li>
+                        <li><strong>A Resolução (A Lição):</strong> As emoções percebem que têm de se revezar. O Léo respira fundo. Ele entrega o brinquedo ao primo.</li>
+                        <li><strong>Moral da História:</strong> O Léo percebe que sentir Raiva ou Medo é normal, mas que pode escolher o que fazer.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Passo 4: Desafio de Roteiro -->
+        <section class="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-900 p-6 md:p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 hover:shadow-xl">
+            <h2 class="text-3xl font-bold mb-4">Passo 4: Desafio de Roteiro - O Sorvete Caído</h2>
+            <p class="text-lg mb-3">A sua vez de escrever! Use o formato de roteiro.</p>
+            <p class="mb-2"><strong>Cenário:</strong> O Léo (a criança) está super feliz. A ALEGRIA está no comando. Ele dá uma lambidela num sorvete gigante.</p>
+            <p class="mb-2"><strong>Ação:</strong> O sorvete escorrega e cai no chão. <code class="text-sm bg-yellow-200 p-1 rounded">SFX: SPLAT!</code></p>
+            <p class="font-bold text-lg mt-5">Desafio: Escreva 1 página de roteiro mostrando o que acontece *dentro* da cabeça do Léo. Como é que a Alegria, a Raiva, a Tristeza e o Medo reagem a este desastre?</p>
+        </section>
+
+        <!-- Passo 5: Exemplo de Roteiro -->
+        <section class="bg-white p-6 md:p-8 rounded-lg shadow-lg mb-8 transition-all duration-300 hover:shadow-xl">
+            <h2 class="text-3xl font-bold text-indigo-600 mb-5">Passo 5: Exemplo de Roteiro (Resolvendo o Desafio)</h2>
+            <p class="mb-6 text-lg">Aqui está uma possível resposta ao desafio do Passo 4.</p>
+
+            <!-- Div de Roteiro com classes personalizadas -->
+            <div class="screenplay overflow-x-auto">
+                <p class="scene-heading">INT. SALA DE CONTROLE (MENTE DO LÉO) - DIA</p>
+                
+                <p class="action">Um painel de controle brilhante. ALEGRIA, amarela e saltitante, está a dançar ao lado dos botões.</p>
+                
+                <p class="character">ALEGRIA</p>
+                <p class="dialogue">O melhor dia de sempre! Sorvete de...</p>
+                
+                <p class="action">Um ecrã gigante à frente mostra a visão do LÉO: um SORVETE DE MORANGO a cair em câmara lenta.</p>
+                
+                <p class="action"><span class="sfx">SFX: SPLAAAAAAAAAT! (abafado, vindo do ecrã)</span></p>
+                
+                <p class="action">Alegria congela. A sua cor amarela esbate-se ligeiramente.</p>
+                
+                <p class="action">MEDO (roxo, trémulo) aparece debaixo do painel.</p>
+                
+                <p class="character">MEDO</p>
+                <p class="dialogue">Oh não, oh não! Está sujo! Germes! A mãe vai zangar-se! Vamos esconder-nos!</p>
+                
+                <p class="action">Medo corre para um botão vermelho gigante escrito "PÂNICO".</p>
+                
+                <p class="character">ALEGRIA</p>
+                <p class="parenthetical">(a pular na frente dele)</p>
+                <p class="dialogue">Não! Calma! Podemos resolver...</p>
+                
+                <p class="action"><span class="sfx">BAM!</span> RAIVA (pequeno, vermelho, fumegante) entra na sala, pontapeando a porta.</p>
+                
+                <p class="character">RAIVA</p>
+                <p class="dialogue">RESOLVER? O SORVETE CAIU! É O FIM DO MUNDO!</p>
+                
+                <p class="action">Raiva corre para o painel, empurra Alegria e Medo para o lado.</p>
+                
+                <p class="action"><span class="sfx">SFX: ALARME DE BIRRA!</span></p>
+                
+                <p class="character">RAIVA</p>
+                <p class="parenthetical">(a esmurrar os botões)</p>
+                <p class="dialogue">Eu quero gritar! Eu quero bater os pés! Eu quero...</p>
+                
+                <p class="action">Uma figura azul e lenta entra. TRISTEZA. Ela senta-se num canto.</p>
+                
+                <p class="action"><span class="sfx">SFX: Som de violino triste e desafinado.</span></p>
+                
+                <p class="character">TRISTEZA</p>
+                <p class="parenthetical">(baixinho)</p>
+                <p class="dialogue">Ele foi-se... para sempre.</p>
+                
+                <p class="action">Raiva para de esmurrar. Ele olha para a Tristeza. Alegria e Medo também olham. A sala fica em silêncio, exceto pelo fungar da Tristeza.</p>
+                
+                <p class="action">Alegria aproxima-se lentamente da Tristeza.</p>
+                
+                <p class="character">ALEGRIA</p>
+                <p class="dialogue">Está tudo bem, Tristeza. É triste. Tivemos azar.</p>
+                
+                <p class="action">Alegria toca num botão. No ecrã, vemos a boca do LÉO a fazer um "beicinho" de choro.</p>
+                
+                <p class="character">RAIVA</p>
+                <p class="parenthetical">(cruzando os braços, menos vermelho)</p>
+                <p class="dialogue">Hmph. Foi uma estupidez... mas sim, é triste.</p>
+                
+                <p class="character">ALEGRIA</p>
+                <p class="parenthetical">(um pouco mais brilhante)</p>
+                <p class="dialogue">Ok! Plano B! Vamos pedir outro à mãe!</p>
+                
+                <p class="action">Alegria agarra o Medo (que está a tremer) e a Raiva (que está emburrado) e puxa-os em direção à porta. A Tristeza segue-os, limpando o nariz.</p>
+                
+                <p class="scene-heading" style="text-align: right; margin-top: 20px; font-weight: bold;">FIM.</p>
+            </div>
+        </section>
+
+    </div> <!-- Fim do Container Principal -->
+
+</body>
+</html>
